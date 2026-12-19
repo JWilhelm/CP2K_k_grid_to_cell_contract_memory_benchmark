@@ -1,0 +1,56 @@
+In file '<run_dir>/0000_build_master/build/src/kpoint_transform.F', around line 2387: Error allocating 65153269760 bytes: Cannot allocate memory
+
+Error termination. Backtrace:
+#0  0x7f106f923d5e in __kpoint_transform_MOD_k_grid_to_cell_contract
+	at <run_dir>/0000_build_master/source/src/kpoint_transform.F:2386
+#1  0x7f106f8da876 in kp_density_contract_tile
+	at <run_dir>/0000_build_master/source/src/kpoint_methods.F:2732
+#2  0x7f106f8da876 in kpoint_density_transform_batched
+	at <run_dir>/0000_build_master/source/src/kpoint_methods.F:2458
+#3  0x7f106f8da876 in __kpoint_methods_MOD_kpoint_density_transform
+	at <run_dir>/0000_build_master/source/src/kpoint_methods.F:2269
+#4  0x7f10707f4ee6 in __qs_scf_diagonalization_MOD_do_general_diag_kp
+	at <run_dir>/0000_build_master/source/src/qs_scf_diagonalization.F:1041
+#5  0x7f107086f6cc in __qs_scf_loop_utils_MOD_qs_scf_new_mos_kp
+	at <run_dir>/0000_build_master/source/src/qs_scf_loop_utils.F:547
+#6  0x7f1070809a74 in __qs_scf_MOD_scf_env_do_scf
+	at <run_dir>/0000_build_master/source/src/qs_scf.F:784
+#7  0x7f1070818dbd in __qs_scf_MOD_scf
+	at <run_dir>/0000_build_master/source/src/qs_scf.F:340
+#8  0x7f10701e3ace in __qs_energy_MOD_qs_energies
+	at <run_dir>/0000_build_master/source/src/qs_energy.F:149
+#9  0x7f106f4043c4 in __force_env_methods_MOD_force_env_calc_energy_force
+	at <run_dir>/0000_build_master/source/src/force_env_methods.F:286
+#10  0x7f1072324bcb in cp2k_run
+	at <run_dir>/0000_build_master/source/src/start/cp2k_runs.F:346
+#11  0x7f1072326634 in __cp2k_runs_MOD_run_input
+	at <run_dir>/0000_build_master/source/src/start/cp2k_runs.F:969
+#12  0x4041c3 in cp2k
+	at <run_dir>/0000_build_master/source/src/start/cp2k.F:408
+#13  0x4022ee in main
+	at <run_dir>/0000_build_master/source/src/start/cp2k.F:44
+Command exited with non-zero status 1
+	Command being timed: "nice -n 10 mpirun -np 1 --bind-to none <run_dir>/runtime_master/cp2k.psmp -i input.inp -o output.out"
+	User time (seconds): 1381.06
+	System time (seconds): 14.92
+	Percent of CPU this job got: 1876%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 1:14.39
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 29644108
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 3637
+	Minor (reclaiming a frame) page faults: 5666267
+	Voluntary context switches: 20345
+	Involuntary context switches: 31616
+	Swaps: 0
+	File system inputs: 30872
+	File system outputs: 1888
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 1
+EXIT 1
