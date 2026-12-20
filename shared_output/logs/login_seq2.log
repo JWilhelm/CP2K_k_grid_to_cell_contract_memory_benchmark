@@ -1,0 +1,9 @@
+CaO_rks_8      master2    1x32  100  RSS    59.2 GB  contract   40.837 s  transform   46.548 s  total  296.312 s  E -52.336371668320375  EXIT 0
+CaO_rks_8      v8         1x32  100  RSS    29.6 GB  contract          s  transform   10.143 s  total  256.536 s  E -52.336371668320346  EXIT 0
+CaO_rks_8      master2     4x8  100  RSS    19.7 GB  contract   44.884 s  transform   57.194 s  total  418.149 s  E -52.336371668320432  EXIT 0
+CaO_rks_8      v8          4x8  100  RSS    13.7 GB  contract          s  transform   12.234 s  total  346.989 s  E -52.336371668320346  EXIT 0
+CaO_uks_8      v8         1x32  100  RSS    44.5 GB  contract          s  transform   16.177 s  total  459.523 s  E -52.336371668320325  EXIT 0
+CaO_rks_12     v8          4x8  100  RSS    16.2 GB  contract          s  transform   20.756 s  total  831.499 s  E -52.336373018940868  EXIT 0
+CaO_rks_2      master2    24x1    0  RSS    23.2 GB  contract   13.880 s  transform   36.007 s  total  352.907 s  E -52.288103776519293  EXIT 0
+CaO_rks_2      v8         24x1    0  RSS    23.2 GB  contract   11.766 s  transform   36.039 s  total  344.925 s  E -52.288103776519087  EXIT 0
+ALL DONE 02:55
